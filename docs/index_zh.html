@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thrill Point - 帮助中心</title>
+    <style>
+        :root {
+            --primary: #930DF2;
+            --accent: #FF5F1F;
+            --bg: #F7F5F8;
+            --text: #121212;
+            --card-bg: #FFFFFF;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+        }
+
+        .navbar {
+            background: white;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+        }
+
+        .brand {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--primary);
+            text-decoration: none;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 4rem auto;
+            padding: 0 2rem;
+        }
+
+        .hero {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .card {
+            background: var(--card-bg);
+            padding: 2.5rem;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+            margin-bottom: 2rem;
+        }
+
+        .contact-btn {
+            display: inline-block;
+            background: var(--primary);
+            color: white;
+            padding: 1rem 2rem;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: transform 0.2s;
+            margin-top: 1rem;
+        }
+
+        .contact-btn:hover {
+            transform: translateY(-2px);
+        }
+
+        .footer {
+            text-align: center;
+            padding: 4rem 2rem;
+            font-size: 0.9rem;
+            color: #666;
+        }
+
+        .footer a {
+            color: var(--primary);
+            text-decoration: none;
+            margin: 0 10px;
+        }
+
+        .lang-switch {
+            text-decoration: none;
+            font-weight: 500;
+            color: var(--text);
+            padding: 0.5rem 1rem;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar">
+        <a href="index_zh.html" class="brand">Thrill Point</a>
+        <a href="index.html" class="lang-switch">English</a>
+    </nav>
+
+    <div class="container">
+        <div class="hero">
+            <h1>帮助中心</h1>
+            <p>我们能如何帮您创作下一个爆款剧本？</p>
+        </div>
+
+        <div class="card">
+            <h2>联系我们</h2>
+            <p>对 Thrill Point 有任何疑问？我们的团队在这里为您提供有关剧本生成、订阅问题或任何技术困难的帮助。</p>
+            <p><strong>电子邮件：</strong> <a href="mailto:support@newtree.tech">support@newtree.tech</a></p>
+            <a href="mailto:support@newtree.tech" class="contact-btn">联系支持</a>
+        </div>
+
+        <div class="card">
+            <h2>常见问题</h2>
+            <h3>积分是如何工作的？</h3>
+            <p>免费用户每天获得 3 个积分。Pro 用户每月获得 100 个积分。生成剧本大纲、对话或剧情反转时会消耗积分。</p>
+
+            <h3>什么是 Thrill Point Pro？</h3>
+            <p>Pro 用户可以使用 5 集剧本模板，增加每月积分额度，并获得完整的 AI 内容生成，无截断。</p>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2026 Thrill Point. 保留所有权利。</p>
+        <p>
+            <a href="privacy_zh.html">隐私政策</a>
+            <a href="terms_zh.html">服务条款</a>
+        </p>
+    </footer>
+</body>
+
+</html>

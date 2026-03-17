@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thrill Point - Privacy Policy</title>
+    <style>
+        :root {
+            --primary: #930DF2;
+            --bg: #F7F5F8;
+            --text: #121212;
+            --card-bg: #FFFFFF;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+        }
+
+        .navbar {
+            background: white;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+        }
+
+        .brand {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--primary);
+            text-decoration: none;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 4rem auto;
+            padding: 0 2rem;
+        }
+
+        .card {
+            background: var(--card-bg);
+            padding: 3rem;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+        }
+
+        h1 {
+            margin-top: 0;
+        }
+
+        h2 {
+            margin-top: 2rem;
+            color: var(--primary);
+        }
+
+        .footer {
+            text-align: center;
+            padding: 4rem 2rem;
+            font-size: 0.9rem;
+            color: #666;
+        }
+
+        .footer a {
+            color: var(--primary);
+            text-decoration: none;
+            margin: 0 10px;
+        }
+
+        .lang-switch {
+            text-decoration: none;
+            font-weight: 500;
+            color: var(--text);
+            padding: 0.5rem 1rem;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar">
+        <a href="index.html" class="brand">Thrill Point</a>
+        <a href="privacy_zh.html" class="lang-switch">中文</a>
+    </nav>
+
+    <div class="container">
+        <div class="card">
+            <h1>Privacy Policy</h1>
+            <p>Last updated: March 17, 2026</p>
+
+            <h2>1. Introduction</h2>
+            <p>Thrill Point ("we", "us", or "our") respects your privacy and is committed to protecting your personal
+                data. This privacy policy explains how we handle your information when you use our mobile application
+                and informs you of your privacy rights.</p>
+
+            <h2>2. Data We Collect</h2>
+            <p>We collect and process the following data:</p>
+            <ul>
+                <li><strong>Scripts &amp; User Content</strong>: Content you create is stored locally on your device and
+                    optionally synced via your personal iCloud container using Apple CloudKit.</li>
+                <li><strong>Device Identifier</strong>: We generate a stable identifier derived from your device's
+                    vendor ID to manage your credit balance and associate your subscription. This identifier is not used
+                    for cross-app tracking.</li>
+                <li><strong>Purchase History</strong>: We use RevenueCat to process and manage subscriptions. RevenueCat
+                    receives your purchase history from the App Store but does not receive payment card details.</li>
+                <li><strong>AI Request Data</strong>: When you use AI generation features, a brief context excerpt from
+                    your script (such as a summary, a short content snippet, and your selected language) is sent to our
+                    backend server powered by Cloudflare Workers AI. We do not store this data after the response is
+                    returned.</li>
+                <li><strong>Diagnostics</strong>: Crash logs and performance data may be collected by Apple and shared
+                    with us in aggregate form. This data is not linked to your identity.</li>
+            </ul>
+
+            <h2>3. How We Use Data</h2>
+            <p>We use your data exclusively to:</p>
+            <ul>
+                <li>Provide AI-powered script generation and creative assistance.</li>
+                <li>Synchronize your scripts across your Apple devices via iCloud.</li>
+                <li>Manage your credit balance and Pro subscription entitlements.</li>
+                <li>Diagnose and fix technical issues using anonymized crash and performance data.</li>
+            </ul>
+
+            <h2>4. Third-Party Services</h2>
+            <p>We work with the following third-party services:</p>
+            <ul>
+                <li><strong>Apple CloudKit</strong>: Stores and syncs your scripts in your personal iCloud container.
+                    Apple's iCloud terms and privacy policy apply.</li>
+                <li><strong>RevenueCat</strong>: Processes subscription management. See
+                    <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">RevenueCat's Privacy
+                        Policy</a>.</li>
+                <li><strong>Cloudflare Workers AI</strong>: Processes AI generation requests. Script excerpts sent to
+                    our Cloudflare Worker are not stored persistently. See
+                    <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">Cloudflare's
+                        Privacy Policy</a>.</li>
+            </ul>
+            <p>We do not sell, rent, or share your personal data with advertisers or data brokers.</p>
+
+            <h2>5. Tracking &amp; Advertising</h2>
+            <p>Thrill Point does not track you across other companies' apps or websites. We do not use advertising SDKs
+                or display ads. We do not participate in any ad-related data sharing.</p>
+
+            <h2>6. Data Retention &amp; Deletion</h2>
+            <ul>
+                <li>Scripts are stored on your device and in your iCloud container for as long as you keep them. You can
+                    delete any script at any time from within the app.</li>
+                <li>AI generation requests are processed in real time and are not stored on our servers after the
+                    response is delivered.</li>
+                <li>Credit and subscription data managed by RevenueCat is retained per their data retention policy.</li>
+                <li>To request complete deletion of any data associated with your device identifier, contact us at
+                    <a href="mailto:support@newtree.tech">support@newtree.tech</a>.</li>
+            </ul>
+
+            <h2>7. Security</h2>
+            <p>All network communication uses TLS encryption. Your scripts are stored securely on your device and in
+                your personal iCloud container. We do not have direct access to your private iCloud data.</p>
+
+            <h2>8. Children's Privacy</h2>
+            <p>Thrill Point is not directed at children under 13. We do not knowingly collect personal information from
+                children. If you believe a child has provided us with personal data, please contact us so we can
+                promptly delete it.</p>
+
+            <h2>9. Your Rights</h2>
+            <p>Depending on your jurisdiction, you may have the right to access, correct, or delete your personal data.
+                Since most of your data is stored locally on your device and in your personal iCloud account, you have
+                direct control over it. For any server-side data inquiries, contact us at the address below.</p>
+
+            <h2>10. Changes to This Policy</h2>
+            <p>We may update this privacy policy from time to time. We will notify you of material changes by updating
+                the "Last updated" date at the top of this page. Continued use of the app after changes constitutes
+                acceptance of the revised policy.</p>
+
+            <h2>11. Contact Us</h2>
+            <p>If you have questions or concerns about this privacy policy, please contact us at:<br>
+                <a href="mailto:support@newtree.tech">support@newtree.tech</a></p>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2026 Thrill Point. All rights reserved.</p>
+        <p>
+            <a href="index.html">Support</a>
+            <a href="terms.html">Terms of Service</a>
+        </p>
+    </footer>
+</body>
+
+</html>

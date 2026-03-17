@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thrill Point - 隐私政策</title>
+    <style>
+        :root {
+            --primary: #930DF2;
+            --bg: #F7F5F8;
+            --text: #121212;
+            --card-bg: #FFFFFF;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+        }
+
+        .navbar {
+            background: white;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+        }
+
+        .brand {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--primary);
+            text-decoration: none;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 4rem auto;
+            padding: 0 2rem;
+        }
+
+        .card {
+            background: var(--card-bg);
+            padding: 3rem;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+        }
+
+        h1 {
+            margin-top: 0;
+        }
+
+        h2 {
+            margin-top: 2rem;
+            color: var(--primary);
+        }
+
+        .footer {
+            text-align: center;
+            padding: 4rem 2rem;
+            font-size: 0.9rem;
+            color: #666;
+        }
+
+        .footer a {
+            color: var(--primary);
+            text-decoration: none;
+            margin: 0 10px;
+        }
+
+        .lang-switch {
+            text-decoration: none;
+            font-weight: 500;
+            color: var(--text);
+            padding: 0.5rem 1rem;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar">
+        <a href="index_zh.html" class="brand">Thrill Point</a>
+        <a href="privacy.html" class="lang-switch">English</a>
+    </nav>
+
+    <div class="container">
+        <div class="card">
+            <h1>隐私政策</h1>
+            <p>最后更新日期：2026年3月17日</p>
+
+            <h2>1. 简介</h2>
+            <p>Thrill Point（"我们"、"我们的"）尊重您的隐私，并致力于保护您的个人数据。本隐私政策说明我们在您使用本应用时如何处理您的信息，并告知您的隐私权利。</p>
+
+            <h2>2. 我们收集的数据</h2>
+            <p>我们收集并处理以下数据：</p>
+            <ul>
+                <li><strong>剧本及用户内容</strong>：您创建的内容存储在设备本地，并可选择通过您的个人 iCloud 容器（Apple CloudKit）同步。</li>
+                <li><strong>设备标识符</strong>：我们根据您设备的供应商 ID 生成一个稳定标识符，用于管理积分余额和关联订阅。该标识符不会用于跨应用追踪。</li>
+                <li><strong>购买历史</strong>：我们使用 RevenueCat 处理和管理订阅。RevenueCat 会从 App Store 接收您的购买历史，但不会获取支付卡信息。</li>
+                <li><strong>AI 请求数据</strong>：当您使用 AI 生成功能时，您剧本的简要上下文摘录（如摘要、简短内容片段和所选语言）会发送至我们基于 Cloudflare Workers AI 的后端服务器。响应返回后，我们不会存储这些数据。</li>
+                <li><strong>诊断数据</strong>：崩溃日志和性能数据可能由 Apple 收集并以聚合形式与我们共享。此类数据不与您的身份关联。</li>
+            </ul>
+
+            <h2>3. 我们如何使用数据</h2>
+            <p>我们仅将您的数据用于以下目的：</p>
+            <ul>
+                <li>提供 AI 驱动的剧本生成和创作辅助。</li>
+                <li>通过 iCloud 在您的 Apple 设备间同步剧本。</li>
+                <li>管理您的积分余额和 Pro 订阅权限。</li>
+                <li>使用匿名化的崩溃和性能数据诊断和修复技术问题。</li>
+            </ul>
+
+            <h2>4. 第三方服务</h2>
+            <p>我们使用以下第三方服务：</p>
+            <ul>
+                <li><strong>Apple CloudKit</strong>：在您的个人 iCloud 容器中存储和同步剧本。适用 Apple 的 iCloud 条款和隐私政策。</li>
+                <li><strong>RevenueCat</strong>：处理订阅管理。请参阅
+                    <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">RevenueCat 隐私政策</a>。</li>
+                <li><strong>Cloudflare Workers AI</strong>：处理 AI 生成请求。发送至我们 Cloudflare Worker 的剧本摘录不会被持久存储。请参阅
+                    <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">Cloudflare 隐私政策</a>。</li>
+            </ul>
+            <p>我们不会向广告商或数据经纪人出售、出租或共享您的个人数据。</p>
+
+            <h2>5. 追踪与广告</h2>
+            <p>Thrill Point 不会跨其他公司的应用或网站追踪您。我们不使用广告 SDK，也不展示广告。我们不参与任何与广告相关的数据共享。</p>
+
+            <h2>6. 数据保留与删除</h2>
+            <ul>
+                <li>剧本存储在您的设备和 iCloud 容器中，您可随时保留。您可以随时在应用内删除任何剧本。</li>
+                <li>AI 生成请求实时处理，响应交付后不会存储在我们的服务器上。</li>
+                <li>由 RevenueCat 管理的积分和订阅数据按其数据保留政策保留。</li>
+                <li>如需请求删除与您设备标识符关联的所有数据，请联系
+                    <a href="mailto:support@newtree.tech">support@newtree.tech</a>。</li>
+            </ul>
+
+            <h2>7. 安全性</h2>
+            <p>所有网络通信均使用 TLS 加密。您的剧本安全地存储在设备和个人 iCloud 容器中。我们无法直接访问您的私人 iCloud 数据。</p>
+
+            <h2>8. 儿童隐私</h2>
+            <p>Thrill Point 不面向 13 岁以下的儿童。我们不会故意收集儿童的个人信息。如果您认为有儿童向我们提供了个人数据，请联系我们以便及时删除。</p>
+
+            <h2>9. 您的权利</h2>
+            <p>根据您所在的司法管辖区，您可能有权访问、更正或删除您的个人数据。由于大部分数据存储在您的设备和个人 iCloud 帐户中，您可以直接控制这些数据。如需查询服务端数据，请通过以下方式联系我们。</p>
+
+            <h2>10. 政策变更</h2>
+            <p>我们可能会不时更新本隐私政策。如有重大变更，我们将通过更新本页顶部的"最后更新日期"通知您。在变更后继续使用应用即表示接受修订后的政策。</p>
+
+            <h2>11. 联系我们</h2>
+            <p>如果您对本隐私政策有任何疑问或顾虑，请联系：<br>
+                <a href="mailto:support@newtree.tech">support@newtree.tech</a></p>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2026 Thrill Point. 保留所有权利。</p>
+        <p>
+            <a href="index_zh.html">帮助中心</a>
+            <a href="terms_zh.html">服务条款</a>
+        </p>
+    </footer>
+</body>
+
+</html>
